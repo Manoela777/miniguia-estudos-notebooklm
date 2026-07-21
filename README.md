@@ -15,6 +15,8 @@ O assunto escolhido para este caderno temático é Como Funcionam os Bancos: Do 
 2. Entender o modelo de negócios bancário tradicional (como o spread em contas, empréstimos e financiamentos).
 3. Analisar a evolução dos meios de pagamento e os mecanismos de segurança e prevenção a fraudes na era digital.
 
+> 💡 **Nota sobre o projeto:** O caderno de estudos deste projeto foi desenvolvido no **NotebookLM**. Você pode tentar acessar o link da área de trabalho [clicando aqui](https://notebooklm.google.com/notebook/6538a89a-cd7a-4d2f-b518-a8200c836ae9). Todo o conteúdo, fontes e respostas geradas pela IA foram documentados na íntegra neste README.
+
 ---
 
 ## 📚 Curadoria de Fontes
